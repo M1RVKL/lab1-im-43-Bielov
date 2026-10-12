@@ -1,6 +1,6 @@
 const ALIVE = 'X';
 const DEAD = '.';
-
+// test change
 function countNeighbors(grid, r, c, rows, cols) {
     let count = 0;
     for (let i = -1; i <= 1; i++) {

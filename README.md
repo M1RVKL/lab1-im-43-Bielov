@@ -21,4 +21,4 @@
 
 Демо відео : https://drive.google.com/drive/u/0/folders/1NdYq-dipCkkEKXyzvUerfhuYP1K6YkAA
 
-
+Посилання на PR : https://github.com/M1RVKL/lab1-im-43-Bielov/pull/11
